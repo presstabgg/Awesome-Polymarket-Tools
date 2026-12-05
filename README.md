@@ -45,7 +45,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [Polymarket Extension for Raycast](https://www.raycast.com/extensions/polymarket) - Search and view Polymarket markets directly from Raycast with price charts, volume tracking, and real-time data
 
 ## Analytics & Tracking
-
+- [Press Tab](https://presstab.gg/) - Esports prediction market tracker for CS2, LoL, Valorant and Dota 2: live streams with Polymarket prices on every match, multiview, team rankings, upset tracking and a free bracket pick'em
 ### Whale Tracking
 
 - [PolyTrack](https://polytrack.org/) - Comprehensive whale tracking with real-time alerts, leaderboards, P&L tracking, and detailed trader profiles
